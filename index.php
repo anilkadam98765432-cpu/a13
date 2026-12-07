@@ -29,8 +29,8 @@
 <script>
  
   window.SUPPORT_PHONE = {
-    display: "+1(855) 367-0014",   
-    tel:     "+18553670014"        
+    display: "+1(888) 225-1295",   
+    tel:     "+18882251295"        
   };
 </script>
 
